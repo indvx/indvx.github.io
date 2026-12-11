@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Dilip Goud, AI engineer and Python developer. Explore selected projects in agentic AI, video automation and backend engineering.">
+<meta name="theme-color" content="#0c1211">
+<title>Dilip Goud | AI Engineer & Python Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0c1211;--panel:#121c19;--line:#2c3c35;--ink:#f0f5ef;--muted:#a8bbb0;--mint:#a8f5c2;--display:"Space Grotesk",system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 "DM Sans",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--mint)}
+a:focus-visible{outline:2px solid var(--mint);outline-offset:5px}
+.wrap{width:min(1280px,calc(100% - 48px));margin:auto}
+header{border-bottom:1px solid var(--line)}
+header .wrap,footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:19px}
+.brand{display:inline-flex;align-items:center;gap:12px;font:700 18px var(--display)}
+.mark{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--mint);color:#13231a;font-size:13px}
+nav{display:flex;gap:26px;flex-wrap:wrap;font-size:16px;color:var(--muted)}
+.hero{background:radial-gradient(ellipse at 76% 40%,#17392b 0%,transparent 58%)}
+.hero .wrap{display:grid;grid-template-columns:1.22fr 1fr;gap:52px;align-items:center;padding-block:88px}
+.eyebrow,.mono{font:600 12px/1.5 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mint)}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3,h4{font-family:var(--display);line-height:1.05;letter-spacing:-.045em}
+h1{font-size:clamp(62px,8.5vw,112px);margin:12px 0 14px}
+h2{font-size:clamp(40px,6vw,63px);margin-bottom:26px}
+h3{font-size:29px;margin-bottom:10px}
+.lead{color:var(--muted);max-width:46ch;font-size:clamp(20px,2.1vw,25px)}
+.actions{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:26px}
+.button{display:inline-block;background:var(--mint);color:#14231b;font-weight:700;padding:11px 17px;border-radius:8px}
+.button:hover{background:#d5ffe2;color:#14231b}
+.text-link{color:var(--mint);font-weight:700}
+.text-link:hover{text-decoration:underline;text-underline-offset:4px}
+.flow{margin:0;border:1px solid #416453;border-radius:18px;padding:24px;background-color:#101d18;background-image:radial-gradient(#345144 1px,transparent 1px);background-size:18px 18px}
+.flow figcaption{margin-bottom:18px}
+.flow ol{padding:0;margin:0;list-style:none;display:grid;gap:11px}
+.flow li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:center;background:#182921;border:1px solid #385446;border-radius:9px;padding:9px 11px}
+.flow li span{font:600 12px ui-monospace,monospace;color:var(--mint);text-align:center}
+.flow small{display:block;color:var(--muted);font-weight:400}
+section{scroll-margin-top:24px}
+.work,.experience,.contact{padding-block:64px 72px;border-top:1px solid var(--line)}
+.highlight,.card{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:26px}
+.highlight{display:grid;grid-template-columns:1.3fr 1fr;gap:30px;border-color:#3e6250;background:linear-gradient(125deg,#1a2d24,#121c19 60%)}
+.highlight h3{font-size:clamp(36px,5vw,53px);margin-top:12px}
+p,dd{color:var(--muted)}
+.tags{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:17px 0 0}
+.tags li{border:1px solid #40584d;border-radius:100px;padding:3px 10px;font-size:14px;color:#d5e4dc}
+.highlight dl{margin:0;display:grid;gap:16px;align-content:center}
+dt{font-weight:700}
+dd{margin:2px 0 0;font-size:16px}
+.meta{color:var(--muted);font-size:13px;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+.card{display:flex;flex-direction:column;align-items:flex-start}
+.card p{margin-bottom:14px}
+.card .text-link{margin-top:auto}
+.experience .layout{display:grid;grid-template-columns:2fr 1fr;gap:32px}
+.role{border-top:1px solid var(--line);padding:23px 0}
+.role h4{font-size:26px;margin-bottom:7px}
+.role time{display:block;margin-bottom:6px;color:var(--mint);font:14px ui-monospace,monospace}
+.company{font-size:clamp(27px,3vw,37px);margin-bottom:7px}
+.location{margin-bottom:19px}
+.study{margin-top:22px}
+footer{background:#101915;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+@media(max-width:850px){.hero .wrap{gap:26px;padding-block:64px}}
+@media(max-width:650px){.wrap{width:calc(100% - 32px)}.hero .wrap,.highlight,.experience .layout,.grid{grid-template-columns:1fr}.hero .wrap{padding-block:48px}nav{gap:12px}.brand{font-size:15px}.mark{display:none}header .wrap{gap:10px}nav{font-size:14px}.grid{gap:12px}.work,.experience,.contact{padding-block:38px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="#top"><span class="mark" aria-hidden="true">DG</span>Dilip Goud</a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main id="top">
+<section class="hero" aria-labelledby="name"><div class="wrap">
+<div><p class="eyebrow">AI engineer · Python developer</p><h1 id="name">Dilip Goud</h1>
+<p class="lead">I build AI agents, real-time voice applications and the backend services that connect them to real workflows.</p>
+<div class="actions"><a class="button" href="#work">Explore my work ↓</a><a class="text-link" href="https://github.com/indvx">GitHub ↗</a></div></div>
+<figure class="flow"><figcaption class="mono">Inside a VoxFlow call</figcaption>
+<ol><li><span aria-hidden="true">01</span><div><strong>Listen</strong><small>Stream the call and transcribe speech in real time</small></div></li>
+<li><span aria-hidden="true">02</span><div><strong>Respond</strong><small>Generate a reply and call CRM tools when needed</small></div></li>
+<li><span aria-hidden="true">03</span><div><strong>Speak</strong><small>Synthesize the reply and stream it back to the caller</small></div></li></ol>
+</figure>
+</div></section>
+<section id="work" class="work"><div class="wrap"><h2>Selected work</h2>
+<article class="highlight"><div><p class="eyebrow">Featured project</p><h3>VoxFlow Voice Agent Backend</h3>
+<p>A real-time AI phone agent that handles inbound and outbound calls, speaks with callers, and can look up or update customer records during a conversation.</p>
+<ul class="tags" aria-label="Technologies"><li>Python</li><li>FastAPI</li><li>Pipecat</li><li>Exotel</li><li>FastMCP</li><li>PostgreSQL</li></ul>
+<p class="meta">Private repository</p></div>
+<dl><div><dt>Streaming voice pipeline</dt><dd>Pipecat connects configurable speech-to-text, language model, and text-to-speech providers over a live audio stream.</dd></div>
+<div><dt>Telephony and CRM</dt><dd>Exotel handles calls and status webhooks. MCP tools give the agent access to customer and call data.</dd></div>
+<div><dt>Call records</dt><dd>PostgreSQL stores customer records, call history, transcripts, and summaries.</dd></div></dl></article>
+<div class="grid">
+<article class="card"><h3>DGShorts AI</h3><p>A scheduled or on-demand FastAPI pipeline that generates Hindi scripts and narration, renders a vertical video, and publishes it to YouTube.</p><p class="meta">Most popular public repo · 2 stars · 1 fork at review</p><a class="text-link" href="https://github.com/indvx/dg_shorts_ai">View DGShorts AI ↗</a></article>
+<article class="card"><h3>AI Video Analyzer</h3><p>Summarizes full videos or selected time ranges and answers follow-up questions with LangGraph and ChromaDB.</p><a class="text-link" href="https://github.com/indvx/ai-video-analyzer-v2">View AI Video Analyzer ↗</a></article>
+<article class="card"><h3>AI Agent with MCP</h3><p>Uses LangGraph to orchestrate multi-step tasks and integrates external tools through the Model Context Protocol.</p><a class="text-link" href="https://github.com/indvx/ai-agent-with-mcp">View AI Agent with MCP ↗</a></article>
+<article class="card"><h3>ExpenseFlow API</h3><p>A containerized FastAPI backend for expense tracking and reporting, with PostgreSQL, JWT authentication and Alembic migrations.</p><a class="text-link" href="https://github.com/indvx/expenseflow-backend">View ExpenseFlow ↗</a></article>
+</div></div></section>
+<section id="experience" class="experience"><div class="wrap"><h2>Experience</h2><div class="layout">
+<div>
+<h3 class="company">Profilics Systems Pvt. Ltd.</h3><p class="location">Ujjain, Madhya Pradesh</p>
+<article class="role"><h4>AI Python Developer</h4><time datetime="2026-02">Feb 2026 – present · Full-time</time><p>Builds LangGraph agents that call tools and connect to external services through MCP.</p></article>
+<article class="role"><h4>Symfony Full Stack Developer</h4><time datetime="2026-02">Feb – May 2026 · Full-time</time><p>Built Symfony services using domain-driven design and synchronized a 30 GB dataset with FastAPI services without direct database access. Integrated LinkedIn creator analytics.</p></article>
+<article class="role"><h4>AI Intern</h4><time datetime="2025-07">Jul – Dec 2025 · Full-time</time><p>Built a document Q&amp;A prototype with semantic retrieval and conversation history, and developed a FastAPI service for AI video analysis.</p></article>
+<article class="role"><h4>Python Developer</h4><time datetime="2023-11">Nov 2023 – Aug 2025 · Full-time</time><p>Designed and deployed APIs for the eEndorsements e-commerce platform and developed microservices using FastAPI and gRPC.</p></article>
+</div><aside class="card"><h3>Technical skills</h3><ul class="tags" aria-label="Technical skills"><li>Python</li><li>SQL</li><li>PHP</li><li>FastAPI</li><li>gRPC</li><li>Symfony</li><li>LangGraph</li><li>LangChain</li><li>MCP</li><li>RAG</li><li>PostgreSQL</li><li>MySQL</li><li>Docker</li></ul>
+<h3 class="study">Education</h3><p>B.Tech, Electronics &amp; Communication Engineering<br>RGPV University · 2019–2023</p></aside>
+</div></div></section>
+<section id="contact" class="contact"><div class="wrap"><h2>Get in touch</h2><div class="actions"><a class="button" href="https://www.linkedin.com/in/dilip-goud-290782235/">Connect on LinkedIn ↗</a><a class="text-link" href="https://github.com/indvx">Find me on GitHub ↗</a></div></div></section>
+</main><footer><div class="wrap"><span>Dilip Goud</span><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
